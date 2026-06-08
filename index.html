@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-circle circle1"></div>
+    <div class="bg-circle circle2"></div>
+
+    <div class="container">
+
+        <div class="icon" id="icon">🌡️</div>
+
+        <h1>Temperature Converter</h1>
+        <p class="subtitle">Convert temperatures instantly</p>
+
+        <input
+            type="number"
+            id="tempInput"
+            placeholder="Enter temperature">
+
+        <select id="unit">
+            <option value="celsius">Celsius (°C)</option>
+            <option value="fahrenheit">Fahrenheit (°F)</option>
+            <option value="kelvin">Kelvin (K)</option>
+        </select>
+
+        <div class="results">
+
+            <div class="result-card">
+                <span>Converted Value 1</span>
+                <h3 id="result1">--</h3>
+            </div>
+
+            <div class="result-card">
+                <span>Converted Value 2</span>
+                <h3 id="result2">--</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
